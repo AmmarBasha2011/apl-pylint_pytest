@@ -1,0 +1,20 @@
+{
+  "name": "pylint_pytest",
+  "package": "pylint-pytest",
+  "version": "1.0.0",
+  "title": "مكتبة pylint_pytest — مكتبة pylint_pytest للغة APL للغة APL",
+  "description": "مكتبة pylint_pytest للغة APL. كلمات عربية للغة APL تلف حزمة pylint_pytest.",
+  "entry": "pylint_pytest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pylint-pytest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pylint_pytest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pylint_pytest"
+}
