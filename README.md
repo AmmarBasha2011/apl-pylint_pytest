@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pylint_pytest للغة APL
 
 مكتبة pylint_pytest للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pylint_pytest`.
